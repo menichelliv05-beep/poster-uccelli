@@ -2,90 +2,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1746.61 2548.52">
   <defs>
     <style>
-      svg {
-        transform: scale(0.6);
-        transform-origin: center;
-      }
-      .cls-1 {
-        fill: #e4e4e5;
-      }
-
-      .cls-2 {
-        fill: #9eb9e2;
-      }
-
-      .cls-3 {
-        fill: #eadf7c;
-      }
-
-      .cls-4 {
-        fill: #b22a3c;
-      }
-
-      .cls-5 {
-        fill: #cfb0d1;
-      }
-
-      .cls-6 {
-        fill: #1d1d1b;
-      }
-
-      .cls-7 {
-        fill: #cba041;
-      }
-
-      .cls-8 {
-        fill: #fff;
-      }
-
-      .cls-9 {
-        fill: #d04982;
-      }
-
-      .cls-10 {
-        fill: #cc3d53;
-      }
-
-      .cls-11 {
-        fill: #7694cc;
-      }
-
-      .cls-12 {
-        fill: #e85629;
-      }
-
-      .cls-13 {
-        fill: #d16e40;
-      }
-
-      .cls-14 {
-        fill: #813a8e;
-      }
-
-      @keyframes spin {
-        from { transform: rotate(0deg); }
-        to { transform: rotate(360deg); }
-      }
-
-      #arancio_tot,
-      #grigio_tot {
-        animation: spin 4s linear infinite;
-        transform-origin: 1174.45px 511.335px;
-      }
-
-      #grigio_tot {
-        transform-origin: 552.72px 1648px;
-      }
-
-      #Livello_3 #poesia path {
-        fill: #1d1d1b;
-        animation: floatFall 6s ease-in-out forwards;
-      }
-
-      #Livello_3 #poesia path:nth-child(even) {
-        animation-delay: 0.75s;
-      }
-
+      svg { transform: scale(0.6); transform-origin: center; }
+      .cls-1 { fill: #e4e4e5; }
+      .cls-2 { fill: #9eb9e2; }
+      .cls-3 { fill: #eadf7c; }
+      .cls-4 { fill: #b22a3c; }
+      .cls-5 { fill: #cfb0d1; }
+      .cls-6 { fill: #1d1d1b; }
+      .cls-7 { fill: #cba041; }
+      .cls-8 { fill: #fff; }
+      .cls-9 { fill: #d04982; }
+      .cls-10 { fill: #cc3d53; }
+      .cls-11 { fill: #7694cc; }
+      .cls-12 { fill: #e85629; }
+      .cls-13 { fill: #d16e40; }
+      .cls-14 { fill: #813a8e; }
+      @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      #arancio_tot, #grigio_tot { animation: spin 4s linear infinite; transform-origin: 1174.45px 511.335px; }
+      #grigio_tot { transform-origin: 552.72px 1648px; }
+      #Livello_3 #poesia path { fill: #1d1d1b; animation: floatFall 6s ease-in-out forwards; }
+      #Livello_3 #poesia path:nth-child(even) { animation-delay: 0.75s; }
       @keyframes floatFall {
         0% { transform: translateY(0); }
         12.5% { transform: translateY(-8px); }
@@ -97,52 +33,15 @@
         85% { transform: translateY(0); }
         100% { transform: translateY(3000px); }
       }
-
-      #click-area {
-        cursor: pointer;
-      }
-
+      #click-area { cursor: pointer; }
       #click-area:active ~ #Livello_1 #uccello_caldo,
-      #click-area:active ~ #Livello_2 #arancio_wrap {
-        transform: translateY(566px);
-      }
-
+      #click-area:active ~ #Livello_2 #arancio_wrap { transform: translateY(566px); }
       #click-area:active ~ #Livello_1 #uccello_freddo,
-      #click-area:active ~ #Livello_2 #grigio_wrap {
-        transform: translateY(-566px);
-      }
-
-      #uccello_caldo {
-        animation: growBounce 3s ease-in-out 7s;
-        transform-origin: 1185px 670px;
-        transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
-      }
-
-      #uccello_freddo {
-        animation: growBounce 3s ease-in-out 7.5s;
-        transform-origin: 521px 1802px;
-        transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
-      }
-
-      #grigio_wrap,
-      #arancio_wrap {
-        animation: growBounce 3s ease-in-out 7s;
-        transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
-      }
-
-      #arancio_wrap {
-        animation-delay: 7.5s;
-      }
-
-      #hint {
-        opacity: 0;
-        animation: showHint 0.6s ease-in 6.5s forwards;
-      }
-
-      @keyframes showHint {
-        to { opacity: 1; }
-      }
-
+      #click-area:active ~ #Livello_2 #grigio_wrap { transform: translateY(-566px); }
+      #uccello_caldo { animation: growBounce 3s ease-in-out 7s; transform-origin: 1185px 670px; transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1); }
+      #uccello_freddo { animation: growBounce 3s ease-in-out 7.5s; transform-origin: 521px 1802px; transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1); }
+      #grigio_wrap, #arancio_wrap { animation: growBounce 3s ease-in-out 7s; transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1); }
+      #arancio_wrap { animation-delay: 7.5s; }
       @keyframes growBounce {
         0% { transform: scale(1); }
         15% { transform: scale(1.5); }
@@ -153,7 +52,114 @@
         85% { transform: scale(1.1); }
         100% { transform: scale(1); }
       }
+      #hint { opacity: 0; animation: showHint 0.6s ease-in 6.5s forwards; }
+      @keyframes showHint { to { opacity: 1; } }
+      #hearts use { fill: #ff0055; opacity: 0; }
+      @keyframes b1 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-398px,-35px) scale(1); opacity: 0; } }
+      @keyframes b2 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-396px,-59px) scale(1); opacity: 0; } }
+      @keyframes b3 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-391px,-83px) scale(1); opacity: 0; } }
+      @keyframes b4 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-386px,-106px) scale(1); opacity: 0; } }
+      @keyframes b5 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-378px,-129px) scale(1); opacity: 0; } }
+      @keyframes b6 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-370px,-152px) scale(1); opacity: 0; } }
+      @keyframes b7 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-360px,-174px) scale(1); opacity: 0; } }
+      @keyframes b8 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-349px,-196px) scale(1); opacity: 0; } }
+      @keyframes b9 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-336px,-216px) scale(1); opacity: 0; } }
+      @keyframes b10 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-323px,-236px) scale(1); opacity: 0; } }
+      @keyframes b11 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-308px,-255px) scale(1); opacity: 0; } }
+      @keyframes b12 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-292px,-274px) scale(1); opacity: 0; } }
+      @keyframes b13 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-275px,-291px) scale(1); opacity: 0; } }
+      @keyframes b14 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-257px,-307px) scale(1); opacity: 0; } }
+      @keyframes b15 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-238px,-322px) scale(1); opacity: 0; } }
+      @keyframes b16 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-218px,-336px) scale(1); opacity: 0; } }
+      @keyframes b17 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-197px,-348px) scale(1); opacity: 0; } }
+      @keyframes b18 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-175px,-359px) scale(1); opacity: 0; } }
+      @keyframes b19 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-153px,-369px) scale(1); opacity: 0; } }
+      @keyframes b20 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-131px,-378px) scale(1); opacity: 0; } }
+      @keyframes b21 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-108px,-385px) scale(1); opacity: 0; } }
+      @keyframes b22 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-84px,-391px) scale(1); opacity: 0; } }
+      @keyframes b23 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-60px,-395px) scale(1); opacity: 0; } }
+      @keyframes b24 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-36px,-398px) scale(1); opacity: 0; } }
+      @keyframes b25 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(-12px,-400px) scale(1); opacity: 0; } }
+      @keyframes b26 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(12px,-400px) scale(1); opacity: 0; } }
+      @keyframes b27 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(36px,-398px) scale(1); opacity: 0; } }
+      @keyframes b28 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(60px,-395px) scale(1); opacity: 0; } }
+      @keyframes b29 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(84px,-391px) scale(1); opacity: 0; } }
+      @keyframes b30 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(108px,-385px) scale(1); opacity: 0; } }
+      @keyframes b31 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(131px,-378px) scale(1); opacity: 0; } }
+      @keyframes b32 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(153px,-369px) scale(1); opacity: 0; } }
+      @keyframes b33 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(175px,-359px) scale(1); opacity: 0; } }
+      @keyframes b34 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(197px,-348px) scale(1); opacity: 0; } }
+      @keyframes b35 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(218px,-336px) scale(1); opacity: 0; } }
+      @keyframes b36 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(238px,-322px) scale(1); opacity: 0; } }
+      @keyframes b37 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(257px,-307px) scale(1); opacity: 0; } }
+      @keyframes b38 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(275px,-291px) scale(1); opacity: 0; } }
+      @keyframes b39 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(292px,-274px) scale(1); opacity: 0; } }
+      @keyframes b40 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(308px,-255px) scale(1); opacity: 0; } }
+      @keyframes b41 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(323px,-236px) scale(1); opacity: 0; } }
+      @keyframes b42 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(336px,-216px) scale(1); opacity: 0; } }
+      @keyframes b43 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(349px,-196px) scale(1); opacity: 0; } }
+      @keyframes b44 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(360px,-174px) scale(1); opacity: 0; } }
+      @keyframes b45 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(370px,-152px) scale(1); opacity: 0; } }
+      @keyframes b46 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(378px,-129px) scale(1); opacity: 0; } }
+      @keyframes b47 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(386px,-106px) scale(1); opacity: 0; } }
+      @keyframes b48 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(391px,-83px) scale(1); opacity: 0; } }
+      @keyframes b49 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(396px,-59px) scale(1); opacity: 0; } }
+      @keyframes b50 { 0% { transform: translate(0,0) scale(0); opacity: 0; } 12% { transform: translate(0,0) scale(5); opacity: 1; } 100% { transform: translate(398px,-35px) scale(1); opacity: 0; } }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(1) { animation: b1 3.5s ease-out 0.00s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(2) { animation: b2 3.5s ease-out 0.05s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(3) { animation: b3 3.5s ease-out 0.10s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(4) { animation: b4 3.5s ease-out 0.00s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(5) { animation: b5 3.5s ease-out 0.05s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(6) { animation: b6 3.5s ease-out 0.10s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(7) { animation: b7 3.5s ease-out 0.00s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(8) { animation: b8 3.5s ease-out 0.05s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(9) { animation: b9 3.5s ease-out 0.10s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(10) { animation: b10 3.5s ease-out 0.00s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(11) { animation: b11 3.5s ease-out 0.05s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(12) { animation: b12 3.5s ease-out 0.10s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(13) { animation: b13 3.5s ease-out 0.00s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(14) { animation: b14 3.5s ease-out 0.05s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(15) { animation: b15 3.5s ease-out 0.10s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(16) { animation: b16 3.5s ease-out 0.00s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(17) { animation: b17 3.5s ease-out 0.05s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(18) { animation: b18 3.5s ease-out 0.10s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(19) { animation: b19 3.5s ease-out 0.00s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(20) { animation: b20 3.5s ease-out 0.05s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(21) { animation: b21 3.5s ease-out 0.10s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(22) { animation: b22 3.5s ease-out 0.00s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(23) { animation: b23 3.5s ease-out 0.05s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(24) { animation: b24 3.5s ease-out 0.10s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(25) { animation: b25 3.5s ease-out 0.00s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(26) { animation: b26 3.5s ease-out 0.05s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(27) { animation: b27 3.5s ease-out 0.10s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(28) { animation: b28 3.5s ease-out 0.00s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(29) { animation: b29 3.5s ease-out 0.05s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(30) { animation: b30 3.5s ease-out 0.10s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(31) { animation: b31 3.5s ease-out 0.00s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(32) { animation: b32 3.5s ease-out 0.05s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(33) { animation: b33 3.5s ease-out 0.10s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(34) { animation: b34 3.5s ease-out 0.00s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(35) { animation: b35 3.5s ease-out 0.05s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(36) { animation: b36 3.5s ease-out 0.10s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(37) { animation: b37 3.5s ease-out 0.00s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(38) { animation: b38 3.5s ease-out 0.05s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(39) { animation: b39 3.5s ease-out 0.10s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(40) { animation: b40 3.5s ease-out 0.00s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(41) { animation: b41 3.5s ease-out 0.05s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(42) { animation: b42 3.5s ease-out 0.10s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(43) { animation: b43 3.5s ease-out 0.00s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(44) { animation: b44 3.5s ease-out 0.05s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(45) { animation: b45 3.5s ease-out 0.10s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(46) { animation: b46 3.5s ease-out 0.00s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(47) { animation: b47 3.5s ease-out 0.05s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(48) { animation: b48 3.5s ease-out 0.10s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(49) { animation: b49 3.5s ease-out 0.00s forwards; }
+      #click-area:active ~ #Livello_2 ~ #hearts use:nth-child(50) { animation: b50 3.5s ease-out 0.05s forwards; }
+
     </style>
+    <g id="heart">
+      <path d="M0,-36 C-16,-52 -36,-36 -36,-16 C-36,4 0,36 0,36 C0,36 36,4 36,-16 C36,-36 16,-52 0,-36 Z"/>
+    </g>
   </defs>
   <rect id="click-area" x="0" y="0" width="100%" height="100%" fill="transparent"/>
   <text id="hint" x="50%" y="30" text-anchor="middle" font-family="monospace" font-size="24" fill="#aaa" pointer-events="none">click e tieni premuto</text>
@@ -391,5 +397,58 @@
         </g>
       </g>
     </g>
+  </g>
+  <g id="hearts">
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+      <use href="#heart" x="175" y="180"/>
+
   </g>
 </svg>
