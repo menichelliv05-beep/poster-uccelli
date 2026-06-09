@@ -2,6 +2,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1746.61 2548.52">
   <defs>
     <style>
+      svg {
+        transform: scale(0.6);
+        transform-origin: center;
+      }
       .cls-1 {
         fill: #e4e4e5;
       }
