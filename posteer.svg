@@ -134,6 +134,15 @@
         animation-delay: 7.5s;
       }
 
+      #hint {
+        opacity: 0;
+        animation: showHint 0.6s ease-in 6.5s forwards;
+      }
+
+      @keyframes showHint {
+        to { opacity: 1; }
+      }
+
       @keyframes growBounce {
         0% { transform: scale(1); }
         15% { transform: scale(1.5); }
@@ -147,7 +156,7 @@
     </style>
   </defs>
   <rect id="click-area" x="0" y="0" width="100%" height="100%" fill="transparent"/>
-  <text x="50%" y="30" text-anchor="middle" font-family="monospace" font-size="24" fill="#aaa" pointer-events="none">click e tieni premuto</text>
+  <text id="hint" x="50%" y="30" text-anchor="middle" font-family="monospace" font-size="24" fill="#aaa" pointer-events="none">click e tieni premuto</text>
   <g id="Livello_1" data-name="Livello 1">
     <g id="uccello_caldo" data-name="uccello caldo">
       <path class="cls-6" d="M1185.2,320.01h0v-1.51c0,.5,0,1,0,1.51Z"/>
