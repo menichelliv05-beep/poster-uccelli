@@ -76,6 +76,22 @@
       #grigio_tot {
         transform-origin: 552.72px 1648px;
       }
+
+      #Livello_3 #poesia path {
+        fill: #1d1d1b;
+        animation: float 1.5s ease-in-out infinite;
+      }
+
+      #Livello_3 #poesia path:nth-child(even) {
+        animation-delay: 0.75s;
+      }
+
+      @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-8px); }
+      }
+
+
     </style>
   </defs>
   <g id="Livello_1" data-name="Livello 1">
