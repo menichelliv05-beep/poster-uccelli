@@ -57,6 +57,21 @@
       .cls-14 {
         fill: #813a8e;
       }
+
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+
+      #arancio_tot,
+      #grigio_tot {
+        animation: spin 4s linear infinite;
+        transform-origin: 1174.45px 511.335px;
+      }
+
+      #grigio_tot {
+        transform-origin: 552.72px 1648px;
+      }
     </style>
   </defs>
   <g id="Livello_1" data-name="Livello 1">
